@@ -1,1 +1,1 @@
-### ## Welcome to the checkout254 wiki!
+### Welcome to the checkout254 wiki!
